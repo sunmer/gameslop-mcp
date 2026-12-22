@@ -39,7 +39,7 @@ npx skills add sunmer/gameslop-mcp
 
 ## Limits
 
-- Benchmarks use likes on the X and Instagram posts that [GameSlop](https://gameslop.live/) tracks. Likes are not plays. Small genres return examples and a warning.
+- Benchmarks cover the [GameSlop](https://gameslop.live/) library and rank games by likes on their X and Instagram posts. Games without such a post are not ranked. Likes are not plays. Small genres return examples and a warning.
 - The AI visibility check reads your page and `robots.txt`. It does not measure how often AI assistants mention your game.
 - The tools are read-only. They never post or submit anything for you.
 
