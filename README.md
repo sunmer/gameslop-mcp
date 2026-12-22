@@ -1,0 +1,55 @@
+# GameSlop MCP
+
+**Get your AI-made game discovered.**
+
+A free marketing assistant for people who make games with AI. It benchmarks your game against its genre, checks its SEO and AI visibility, and finds places to launch. Works in ChatGPT, Claude, Cursor and Codex. No account or API key.
+
+![GameSlop MCP benchmarks a racing game, checks if it is ready to launch, and lists places to launch it](assets/gameslop-mcp.gif)
+
+## Install
+
+MCP server URL:
+
+```text
+https://gameslop.live/mcp
+```
+
+- **ChatGPT and Claude:** add a custom connector with this URL and no authentication.
+- **Claude Code:** `claude mcp add --transport http gameslop https://gameslop.live/mcp`
+- **Codex:** `codex mcp add gameslop --url https://gameslop.live/mcp`
+- **Cursor:** add this to `mcp.json`:
+
+```json
+{"mcpServers": {"gameslop": {"url": "https://gameslop.live/mcp"}}}
+```
+
+Coding agents can also install the skill, which runs the full launch workflow on your project:
+
+```bash
+npx skills add sunmer/gameslop-mcp
+```
+
+## What you can ask
+
+| Ask | Tool | You get |
+|---|---|---|
+| "What's winning in racing?" | `get_ai_game_trends` | The most-liked AI games in your genre, the median to beat, and three takeaways |
+| "Is my game ready?" | `audit_game_launch` | Link, share preview, SEO, AI visibility and mobile checks, with fixes, page tags and launch posts |
+| "Where should I launch?" | `get_launch_directories` | Showcases, portals, launch sites and communities, with submission links and tips |
+
+## Limits
+
+- Benchmarks use likes on the X and Instagram posts that [GameSlop](https://gameslop.live/) tracks. Likes are not plays. Small genres return examples and a warning.
+- The AI visibility check reads your page and `robots.txt`. It does not measure how often AI assistants mention your game.
+- The tools are read-only. They never post or submit anything for you.
+
+## Links
+
+- [Docs](https://gameslop.live/mcp-docs/)
+- [MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers?search=live.gameslop) (`live.gameslop/launch`)
+
+This repository holds the skill and the registry metadata. GameSlop hosts the server.
+
+## License
+
+MIT-0
