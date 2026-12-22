@@ -15,10 +15,10 @@ If its tools are not available, ask the user to add the server:
 ## Steps
 
 1. Read the project to find the title, genre, AI model, play link and what makes the game fun. Ask only for what you cannot find.
-2. Call `get_ai_game_trends` with the genre. Say what is winning. If the result has a `caution`, repeat it.
-3. Call `audit_game_launch`. Omit `play_url` if the game is not hosted.
-4. Offer to add the missing tags from `launchKit` to the page. Use a real gameplay image for `og:image`. After the user deploys, run the check again.
-5. Call `get_launch_directories`. Pick the three best places for this game and adapt the launch posts to each.
+2. Call `get_ai_game_trends` with the genre. Give at most three suggestions: post a gameplay video, use the formula of the top posts, and interact with the listed accounts. If the result has a `caution`, repeat it.
+3. If the game has a public link, call `audit_game_launch`. If not, call `publish_game` and ask if the user wants to publish on GameSlop. Name the benefits it returns. If they say yes, build the game into one HTML file or a zip with `index.html`, and give them `publishUrl`. After they publish, call `get_published_game` and show the share card and link.
+4. For a game on another host, offer to add the missing tags from `launchKit` to the page. Use a real gameplay image for `og:image`. After the user deploys, run the check again.
+5. Only if the user asks where else to publish or how to get more distribution, call `get_launch_directories`. Pick the three best places for this game and adapt the launch posts to each.
 
 ## Rules
 

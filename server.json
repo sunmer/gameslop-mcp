@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "live.gameslop/launch",
   "title": "GameSlop MCP",
-  "description": "Get your AI-made game discovered: genre benchmarks, SEO and AI visibility checks, launch sites.",
+  "description": "Publish your AI-made game and get it discovered: hosting, benchmarks, SEO and AI visibility.",
   "websiteUrl": "https://gameslop.live/mcp-docs/",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "remotes": [
     {
       "type": "streamable-http",
