@@ -1,5 +1,7 @@
 # GameSlop MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sunmer-gameslop-mcp-ff93a4da/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sunmer-gameslop-mcp-ff93a4da)
+
 **Publish your AI-made game and get it discovered.**
 
 A free marketing assistant for people who make games with AI. It benchmarks your game against its genre, checks its SEO and AI visibility, and finds places to launch. Works in ChatGPT, Claude, Cursor and Codex. No account or API key.
